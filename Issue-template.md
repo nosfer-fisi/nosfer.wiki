@@ -1,5 +1,3 @@
-# Issue template!
-
 Cada issue debería seguir una plantilla de modo que se exprese mejor el problema para quien tenga la capacidad de arreglarlo! Esta plantilla tiene 2 partes:
 
 1. La cabecera
